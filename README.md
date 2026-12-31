@@ -1,1 +1,1 @@
-# auth-sdk-rs
+# 🦀 auth-sdk-rs
