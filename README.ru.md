@@ -4,8 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-> **В разработке, пользоваться пока нечем.** Это порт Microcore Auth SDK с Go на
-> Rust. Пока в репозитории правила проекта, проверки и черновик спеки. Кода крейтов
+> **В разработке, пользоваться пока нечем.** Это порт на Rust оригинального
+> [Microcore Auth SDK](https://github.com/go-microcore/auth-sdk), написанного на Go.
+> Пока в репозитории правила проекта, проверки и черновик спеки. Кода крейтов
 > нет: он появится после одобрения спеки. API и структура будут меняться.
 
 Microcore Auth — сервис, который выпускает токены и хранит роли и политики доступа. Этот
@@ -47,4 +48,5 @@ microcore-auth-sdk = { git = "https://github.com/rust-microcore/auth-sdk-rs" }
 
 This project is licensed under the terms of the [MIT License](LICENSE).
 
-Copyright © 2026 Microcore
+Copyright (c) 2025 Microcore (оригинал на Go)\
+Copyright (c) 2026 rust-microcore (этот порт)
